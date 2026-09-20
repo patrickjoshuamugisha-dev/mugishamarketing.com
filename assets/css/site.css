@@ -63,8 +63,8 @@ p{color:var(--soft);text-wrap:pretty}
 
 /* ---------- hero ---------- */
 .hero{min-height:100svh;display:grid;grid-template-rows:auto 1fr auto}
-.hero-stage{align-self:center;padding-top:clamp(2rem,5vw,4rem);padding-bottom:clamp(2rem,5vw,4rem);row-gap:clamp(2.25rem,5vw,4.5rem)}
-.hero h1{grid-column:1 / span 10;max-width:10.2em}
+.hero-stage{align-self:center;padding-top:clamp(1rem,3svh,4rem);padding-bottom:clamp(1rem,3svh,4rem);row-gap:clamp(2rem,5svh,4.5rem)}
+.hero h1{grid-column:1 / span 10;max-width:10.2em;font-size:clamp(2.7rem,min(11.5vw,13.5svh),6.4rem)}
 .hero h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.12em;margin-bottom:-.12em}
 .hero h1 .w>span{display:inline-block}
 .hero-say{grid-column:8 / span 5}
